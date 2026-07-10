@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-inter: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: #111111;
+  background: #ffffff;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Tiện ích cho khối nội dung văn bản (privacy / terms) */
+.prose-legal h2 {
+  @apply mt-10 mb-3 text-xl font-semibold text-ink;
+}
+.prose-legal h3 {
+  @apply mt-6 mb-2 text-base font-semibold text-ink;
+}
+.prose-legal p {
+  @apply mb-4 leading-relaxed text-subtle;
+}
+.prose-legal ul {
+  @apply mb-4 list-disc space-y-2 pl-6 text-subtle;
+}
+.prose-legal a {
+  @apply text-accent underline underline-offset-2;
+}

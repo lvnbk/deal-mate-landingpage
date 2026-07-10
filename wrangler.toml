@@ -1,0 +1,8 @@
+# Cloudflare Pages config cho landing page Giá Tốt.
+# Deploy: `bun run deploy` (build + upload thư mục ./out).
+#
+# `name` = tên project trên Cloudflare Pages (đổi tuỳ ý, chỉ chữ thường + gạch ngang).
+# `pages_build_output_dir` = thư mục static do `next build` sinh ra (output: 'export').
+name = "giatot-landing"
+pages_build_output_dir = "out"
+compatibility_date = "2026-07-08"
