@@ -1,0 +1,39 @@
+name: Deploy to Cloudflare Pages
+
+# Trigger: mỗi khi có commit mới push vào main
+on:
+  push:
+    branches: [main]
+  # Cho phép chạy tay từ tab Actions nếu cần deploy lại
+  workflow_dispatch:
+
+# Chỉ chạy 1 deploy tại 1 thời điểm; push mới sẽ huỷ run cũ đang chạy
+concurrency:
+  group: deploy-landing
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Bun
+        uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: latest
+
+      - name: Install dependencies
+        run: bun install --frozen-lockfile
+
+      - name: Build (Next.js static export -> out/)
+        run: bun run build
+
+      - name: Deploy to Cloudflare Pages
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        # wrangler.toml đã khai báo name=giatot-landing + pages_build_output_dir=out.
+        # --branch=main => deploy vào môi trường Production (đúng project đang gắn giatot.tech).
+        run: bunx wrangler pages deploy out --project-name=giatot-landing --branch=main
