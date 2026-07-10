@@ -14,7 +14,7 @@ export const site = {
   appStoreUrl: '#',
   playStoreUrl: '#',
   // Ngày cập nhật văn bản pháp lý.
-  legalUpdatedAt: '08/07/2026',
+  legalUpdatedAt: '10/07/2026',
 };
 
 export type NavLink = { label: string; href: string };

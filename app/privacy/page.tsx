@@ -41,11 +41,21 @@ export default function PrivacyPage() {
           <strong>Dữ liệu kỹ thuật:</strong> loại thiết bị, phiên bản hệ điều
           hành và nhật ký lỗi cơ bản để khắc phục sự cố.
         </li>
+        <li>
+          <strong>Trạng thái mua hàng:</strong> nếu bạn mua gói gỡ quảng cáo,
+          chúng tôi lưu trạng thái &ldquo;đã mua&rdquo; gắn với mã thiết bị ẩn
+          danh để mở khoá và khôi phục quyền không quảng cáo. Việc thanh toán do
+          App Store (Apple) hoặc Google Play xử lý; chúng tôi{' '}
+          <strong>không</strong> nhận hay lưu số thẻ của bạn.
+        </li>
       </ul>
       <p>
         Chúng tôi <strong>không</strong> thu thập tên, số điện thoại, email hay
-        thông tin thanh toán của bạn. Mọi giao dịch mua hàng diễn ra trên trang
-        của nhà bán lẻ, không phải trong {site.name}.
+        thông tin thẻ thanh toán của bạn. Với gói gỡ quảng cáo mua trong ứng
+        dụng, việc thanh toán được App Store hoặc Google Play xử lý theo chính
+        sách của họ — chúng tôi chỉ nhận thông tin xác nhận giao dịch (không kèm
+        số thẻ). Mọi giao dịch mua hàng với nhà bán lẻ vẫn diễn ra trên trang
+        của họ, không phải trong {site.name}.
       </p>
 
       <h2>2. Cách chúng tôi sử dụng thông tin</h2>
@@ -70,14 +80,26 @@ export default function PrivacyPage() {
         này có thể thu thập số nhận dạng thiết bị theo chính sách của họ.
       </p>
 
-      <h2>4. Chia sẻ dữ liệu</h2>
+      <h2>4. Mua hàng trong ứng dụng (In-App Purchase)</h2>
+      <p>
+        {site.name} cung cấp gói <strong>gỡ quảng cáo</strong> dưới dạng mua một
+        lần trong ứng dụng. Giao dịch được xử lý hoàn toàn qua{' '}
+        <strong>App Store của Apple</strong> hoặc{' '}
+        <strong>Google Play của Google</strong>. Chúng tôi không thấy và không
+        lưu thông tin thẻ, tài khoản thanh toán hay danh tính của bạn — các nền
+        tảng này chỉ trả về cho chúng tôi biên nhận xác nhận rằng giao dịch đã
+        thành công. Việc thu thập và xử lý dữ liệu thanh toán tuân theo chính
+        sách bảo mật của Apple và Google.
+      </p>
+
+      <h2>5. Chia sẻ dữ liệu</h2>
       <p>
         Chúng tôi <strong>không bán</strong> dữ liệu cá nhân của bạn. Chúng tôi
         chỉ chia sẻ thông tin với các nhà cung cấp dịch vụ giúp vận hành ứng
         dụng (lưu trữ, thông báo, phân tích) hoặc khi pháp luật yêu cầu.
       </p>
 
-      <h2>5. Lưu trữ & bảo mật</h2>
+      <h2>6. Lưu trữ & bảo mật</h2>
       <p>
         Dữ liệu được lưu trên hạ tầng đám mây an toàn và chỉ giữ trong thời gian
         cần thiết cho mục đích nêu trên. Chúng tôi áp dụng các biện pháp kỹ
@@ -85,7 +107,7 @@ export default function PrivacyPage() {
         nào là an toàn tuyệt đối.
       </p>
 
-      <h2>6. Lựa chọn của bạn</h2>
+      <h2>7. Lựa chọn của bạn</h2>
       <ul>
         <li>Tắt thông báo bất cứ lúc nào trong cài đặt thiết bị.</li>
         <li>
@@ -98,21 +120,21 @@ export default function PrivacyPage() {
         </li>
       </ul>
 
-      <h2>7. Quyền riêng tư của trẻ em</h2>
+      <h2>8. Quyền riêng tư của trẻ em</h2>
       <p>
         {site.name} không hướng tới trẻ em dưới 13 tuổi và chúng tôi không cố ý
         thu thập dữ liệu từ trẻ em. Nếu bạn cho rằng chúng tôi vô tình làm vậy,
         vui lòng liên hệ để chúng tôi xoá thông tin.
       </p>
 
-      <h2>8. Thay đổi chính sách</h2>
+      <h2>9. Thay đổi chính sách</h2>
       <p>
         Chúng tôi có thể cập nhật chính sách này theo thời gian. Bản mới sẽ được
         đăng tại trang này kèm ngày &ldquo;Cập nhật lần cuối&rdquo; mới. Việc bạn
         tiếp tục sử dụng ứng dụng đồng nghĩa với việc chấp nhận thay đổi.
       </p>
 
-      <h2>9. Liên hệ</h2>
+      <h2>10. Liên hệ</h2>
       <p>
         Nếu có câu hỏi về chính sách bảo mật, hãy liên hệ:{' '}
         <a href={`mailto:${site.email}`}>{site.email}</a>.
